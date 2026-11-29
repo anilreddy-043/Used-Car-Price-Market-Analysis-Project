@@ -1,4 +1,4 @@
-# 🚗 Used Car Price & Market Analysis Project
+# 🚗 Car Price & Market Analysis Project
 
 ## 📌 Project Overview
 
