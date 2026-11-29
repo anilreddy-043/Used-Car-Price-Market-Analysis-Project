@@ -133,7 +133,7 @@ jupyter notebook
 
 🔗 **LinkedIn:** [Anil Reddy](https://www.linkedin.com/in/anil-reddy-seelam/)
 
-🔗 **Gmail:** [anilreddy](anilreddyseelam118@gmail.com)
+🔗 [📧 Email Me](mailto:anilreddyseelam118@gmail.com)
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
